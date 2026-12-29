@@ -1,0 +1,965 @@
+<!DOCTYPE html>
+<html lang="en-US">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Laptop Computers, Desktops, Printers, Ink &amp; Toner | HP® USA</title>
+  <link rel="icon" type="image/svg+xml" href="assets/hp-favicon.svg" />
+  <meta name="description"
+    content="Explore the official HP USA website for laptops, OmniBook AI PCs, desktops, Smart Tank printers, monitors, accessories, business solutions, and support." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,300;0,9..40,400;0,9..40,500;0,9..40,600;0,9..40,700;1,9..40,400&display=swap"
+    rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+
+<body>
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+
+  <!-- Global HP DigitNav Header -->
+  <header class="digitnav" id="siteHeader">
+    <div class="digitnav__container">
+      <div class="digitnav__left">
+        <!-- Official HP Circular Mark -->
+        <a class="digitnav__logo" href="index.html"
+          aria-label="HP® USA | Laptops, Computers, Desktops, Printers, and more" title="HP® USA">
+          <svg viewBox="0 0 32 32" width="44" height="44" aria-hidden="true">
+            <path
+              d="M16.04 0 12.6 9.65h2.34c1.69 0 2.4 1.33 1.87 2.82l-3.42 9.6H9.95L13.7 11.5h-1.77L8.17 22.07H4.7L12.43.4a16 16 0 0 0-.33 31.12L19.9 9.6h5.66c1.17 0 2.64.79 2 2.58l-3.17 8.97c-.4 1.14-1.37 1.37-2.14 1.37h-3.48L15.4 32l.6.01a16 16 0 0 0 .04-32Zm6.67 11.48-3.28 9.2h1.74l3.28-9.2h-1.74Z" />
+          </svg>
+        </a>
+
+        <!-- Primary Navigation -->
+        <nav class="digitnav__menu" aria-label="Main menu">
+          <ul role="menubar">
+            <li class="menu-item" role="none" data-menu="laptops">
+              <button class="menu-link" role="menuitem" aria-expanded="false"
+                aria-controls="drawer-laptops">Laptops</button>
+            </li>
+            <li class="menu-item" role="none" data-menu="desktops">
+              <button class="menu-link" role="menuitem" aria-expanded="false"
+                aria-controls="drawer-desktops">Desktops</button>
+            </li>
+            <li class="menu-item" role="none" data-menu="printers">
+              <button class="menu-link" role="menuitem" aria-expanded="false"
+                aria-controls="drawer-printers">Printers</button>
+            </li>
+            <li class="menu-item" role="none" data-menu="accessories">
+              <button class="menu-link" role="menuitem" aria-expanded="false"
+                aria-controls="drawer-accessories">Accessories</button>
+            </li>
+            <li class="menu-item" role="none" data-menu="business">
+              <button class="menu-link" role="menuitem" aria-expanded="false" aria-controls="drawer-business">Business
+                Solutions</button>
+            </li>
+            <li class="menu-item" role="none" data-menu="support">
+              <button class="menu-link" role="menuitem" aria-expanded="false"
+                aria-controls="drawer-support">Support</button>
+            </li>
+          </ul>
+        </nav>
+      </div>
+
+      <!-- Right Controls: Search, Cart, Sign In, Mobile Hamburger -->
+      <div class="digitnav__right">
+        <div class="header-search" id="headerSearch">
+          <input type="search" id="searchInput" class="header-search__input" placeholder="What are you looking for?"
+            aria-label="Search HP USA" autocomplete="off" />
+          <button type="button" class="header-search__clear" id="searchClearBtn" aria-label="Clear search" hidden>
+            <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2">
+              <path d="M18 6 6 18M6 6l12 12" />
+            </svg>
+          </button>
+          <button type="button" class="header-search__btn" id="searchSubmitBtn" aria-label="Search">
+            <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2">
+              <circle cx="11" cy="11" r="7" />
+              <path d="m20 20-3.5-3.5" />
+            </svg>
+          </button>
+          <div class="search-dropdown" id="searchDropdown" hidden></div>
+        </div>
+
+        <button type="button" class="icon-btn mobile-search-trigger" id="mobileSearchTrigger" aria-label="Open search">
+          <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.8">
+            <circle cx="11" cy="11" r="7" />
+            <path d="m20 20-3.5-3.5" />
+          </svg>
+        </button>
+
+        <button type="button" class="icon-btn cart-trigger" id="cartTrigger" aria-label="Shopping cart">
+          <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.8">
+            <circle cx="9" cy="20" r="1.3" />
+            <circle cx="18" cy="20" r="1.3" />
+            <path d="M2 3h3l2.2 11.5a2 2 0 0 0 2 1.6h8.7a2 2 0 0 0 2-1.5L21.5 7H6" />
+          </svg>
+        </button>
+
+        <button type="button" class="signin-btn" id="signinTrigger" aria-label="Sign in">
+          Sign in
+        </button>
+
+        <button type="button" class="icon-btn mobile-menu-trigger" id="mobileMenuTrigger" aria-label="Open menu"
+          aria-expanded="false">
+          <svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="2">
+            <path d="M3 6h18M3 12h18M3 18h18" />
+          </svg>
+        </button>
+      </div>
+    </div>
+
+    <!-- Mega-Menu Drawers (populated cleanly via markup for instant hover/click) -->
+    <div class="mega-backdrop" id="megaBackdrop" hidden></div>
+    <div class="mega-drawer" id="megaDrawer" hidden>
+      <div class="mega-drawer__inner" id="megaDrawerContent"></div>
+    </div>
+  </header>
+
+  <!-- Mobile Navigation Drawer -->
+  <div class="mobile-nav" id="mobileNav" hidden>
+    <div class="mobile-nav__header">
+      <span class="mobile-nav__title">Menu</span>
+      <button type="button" class="icon-btn" id="mobileNavClose" aria-label="Close menu">
+        <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2">
+          <path d="M18 6 6 18M6 6l12 12" />
+        </svg>
+      </button>
+    </div>
+    <div class="mobile-nav__body" id="mobileNavBody"></div>
+  </div>
+
+  <!-- Cart Slide-Over Drawer -->
+  <div class="drawer-overlay" id="drawerOverlay" hidden></div>
+  <aside class="cart-drawer" id="cartDrawer" aria-label="Shopping cart" hidden>
+    <div class="cart-drawer__header">
+      <h2>Your Cart</h2>
+      <button type="button" class="icon-btn" id="cartCloseBtn" aria-label="Close cart">
+        <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2">
+          <path d="M18 6 6 18M6 6l12 12" />
+        </svg>
+      </button>
+    </div>
+    <div class="cart-drawer__body">
+      <div class="cart-empty">
+        <svg viewBox="0 0 48 48" width="56" height="56" fill="none" stroke="#959595" stroke-width="1.5">
+          <circle cx="18" cy="40" r="2.5" />
+          <circle cx="36" cy="40" r="2.5" />
+          <path d="M4 6h6l4.4 23a4 4 0 0 0 4 3.2h17.4a4 4 0 0 0 3.9-3L43 14H12" />
+        </svg>
+        <h3>Your Cart is Empty</h3>
+        <p>Explore the latest HP OmniBook AI PCs, Smart Tank printers, monitors, and accessories.</p>
+        <a href="https://www.hp.com/us-en/shop/" class="btn btn--blue btn--lg">Shop HP USA Store</a>
+      </div>
+    </div>
+  </aside>
+
+  <!-- Sign-In Modal -->
+  <div class="modal-backdrop" id="signinModal" hidden role="dialog" aria-modal="true" aria-labelledby="signinTitle">
+    <div class="modal-card">
+      <button type="button" class="modal-close" id="signinCloseBtn" aria-label="Close sign in dialog">
+        <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2">
+          <path d="M18 6 6 18M6 6l12 12" />
+        </svg>
+      </button>
+      <div class="modal-logo">
+        <svg viewBox="0 0 32 32" width="40" height="40" fill="#024ad8">
+          <path
+            d="M16.04 0 12.6 9.65h2.34c1.69 0 2.4 1.33 1.87 2.82l-3.42 9.6H9.95L13.7 11.5h-1.77L8.17 22.07H4.7L12.43.4a16 16 0 0 0-.33 31.12L19.9 9.6h5.66c1.17 0 2.64.79 2 2.58l-3.17 8.97c-.4 1.14-1.37 1.37-2.14 1.37h-3.48L15.4 32l.6.01a16 16 0 0 0 .04-32Zm6.67 11.48-3.28 9.2h1.74l3.28-9.2h-1.74Z" />
+        </svg>
+      </div>
+      <h2 id="signinTitle">Sign in to HP Account</h2>
+      <p class="modal-subtitle">Manage your HP.com Orders, Subscriptions &amp; Services, and Devices.</p>
+      <form class="modal-form" id="signinForm">
+        <label for="signinEmail">Email or username</label>
+        <input id="signinEmail" type="email" placeholder="name@example.com" required />
+        <button type="submit" class="btn btn--blue btn--lg btn--full">Use HP Account</button>
+      </form>
+      <div class="modal-links">
+        <a href="https://www.hp.com/us-en/shop/">HP.com Orders</a>
+        <a href="https://support.hp.com/us-en/">Subscriptions &amp; Services</a>
+        <a href="https://support.hp.com/us-en/drivers">Devices</a>
+      </div>
+    </div>
+  </div>
+
+  <!-- Country/Region Selector Modal -->
+  <div class="modal-backdrop" id="countryModal" hidden role="dialog" aria-modal="true" aria-labelledby="countryTitle">
+    <div class="modal-card modal-card--wide">
+      <button type="button" class="modal-close" id="countryCloseBtn" aria-label="Close country selector">
+        <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2">
+          <path d="M18 6 6 18M6 6l12 12" />
+        </svg>
+      </button>
+      <h2 id="countryTitle">Select your Country / Region</h2>
+      <div class="country-grid">
+        <a href="https://www.hp.com/us-en/home.html" class="active">USA (English)</a>
+        <a href="https://www.hp.com/gb-en/home.html">United Kingdom</a>
+        <a href="https://www.hp.com/ca-en/home.html">Canada</a>
+        <a href="https://www.hp.com/au-en/home.html">Australia</a>
+        <a href="https://www.hp.com/sg-en/home.html">Singapore</a>
+        <a href="https://www.hp.com/de-de/home.html">Deutschland</a>
+        <a href="https://www.hp.com/fr-fr/home.html">France</a>
+        <a href="https://www.hp.com/jp-ja/home.html">Japan</a>
+        <a href="https://www.hp.com/ae-en/home.html">United Arab Emirates</a>
+        <a href="https://www.hp.com/emea_africa-en/home.html">Africa</a>
+        <a href="https://www.hp.com/ar-es/home.html">Argentina</a>
+      </div>
+    </div>
+  </div>
+
+  <!-- MAIN CONTENT -->
+  <main id="main-content">
+
+    <!-- SECTION 1: HERO CAROUSEL (#f7f7f9 outer background, #FFFFFF split banner slides, #024ad8 & #000 buttons) -->
+    <section class="hero-carousel" id="heroCarousel" aria-label="Featured promotions">
+      <div class="hero-carousel__track" id="heroTrack">
+
+        <!-- Slide 1: Holiday Laptop Deals -->
+        <article class="hero-slide is-active" data-slide="0" aria-hidden="false">
+          <div class="hero-slide__inner">
+            <div class="hero-slide__content">
+              <h1 class="hero-slide__title">Sleigh Your Tasks with Holiday Laptop Deals</h1>
+              <p class="hero-slide__desc">Save more with cashback and warranty coverage.</p>
+              <div class="cta-row">
+                <a href="https://www.hp.com/us-en/shop/laptops-tablets/laptop-promotions.html"
+                  class="btn btn--black btn--lg">Shop</a>
+              </div>
+            </div>
+            <div class="hero-slide__media">
+              <img src="assets/holidays-it-desktop.png"
+                alt="Woman relaxing on a sofa using an HP laptop with holiday decorations in the background" />
+            </div>
+          </div>
+        </article>
+
+        <!-- Slide 2: HP OmniBook 5 14" (Video Slide) -->
+        <article class="hero-slide" data-slide="1" aria-hidden="true">
+          <div class="hero-slide__inner hero-slide__inner--video">
+            <div class="hero-slide__content">
+              <p class="hero-slide__eyebrow">Built for what's next</p>
+              <h2 class="hero-slide__title">HP OmniBook 5 14”</h2>
+              <p class="hero-slide__desc">Keep up with everything life throws at you with up to 42 hours of local video
+                playback, Intel® Core™ 5 performance, and built-in HDMI, so you're always ready for what's next.</p>
+              <div class="cta-row">
+                <a href="https://www.hp.com/us-en/laptops/home-laptops/omnibook/omnibook-5-ai-pc/omnibook-5-14-ai-laptop.html"
+                  class="btn btn--blue btn--lg">Learn</a>
+                <a href="https://www.hp.com/us-en/shop/laptops-tablets/personal-laptops/omnibook-5-laptops.html"
+                  class="btn btn--outline-blue btn--lg">Shop</a>
+              </div>
+            </div>
+            <div class="hero-slide__media hero-slide__media--video">
+              <video id="omnibookVideo" src="assets/omnibook-5-ai-pc-video.mp4" muted loop playsinline autoplay
+                preload="metadata" aria-label="HP OmniBook 5 AI PC video showcase"></video>
+              <div class="video-accent-slash" aria-hidden="true"></div>
+            </div>
+          </div>
+        </article>
+
+        <!-- Slide 3: HP Poly Headsets -->
+        <article class="hero-slide" data-slide="2" aria-hidden="true">
+          <div class="hero-slide__inner">
+            <div class="hero-slide__content">
+              <p class="hero-slide__eyebrow">HP Poly Headsets</p>
+              <h2 class="hero-slide__title">Work Here, There, Anywhere</h2>
+              <p class="hero-slide__desc">HP Poly headsets are beautifully designed tech that let you hear and be heard
+                from anywhere with incredible clarity and no distractions</p>
+              <div class="cta-row">
+                <a href="https://www.hp.com/us-en/poly/headsets.html" class="btn btn--black btn--lg">Learn</a>
+                <a href="https://www.hp.com/us-en/shop/listings/accessories?prodtype=audio-video-multimedia&subbrand=poly"
+                  class="btn btn--outline-black btn--lg">Shop</a>
+              </div>
+            </div>
+            <div class="hero-slide__media">
+              <img src="assets/poly-VISID-desktop.png"
+                alt="Team collaborating in a modern conference room using HP Poly video and audio solutions" />
+            </div>
+          </div>
+        </article>
+
+        <!-- Slide 4: HP World Store -->
+        <article class="hero-slide" data-slide="3" aria-hidden="true">
+          <div class="hero-slide__inner">
+            <div class="hero-slide__content">
+              <h2 class="hero-slide__title hero-slide__title--md">Experience the power of Next-Gen AI PCs at your
+                nearest HP World Store.</h2>
+              <p class="hero-slide__desc">Discover HP’s cutting-edge OmniBook Ultra and Copilot+ AI PCs at HP
+                World—USA’s trusted laptop showroom network with in-store support and launch-day offers.</p>
+              <div class="cta-row">
+                <a href="https://www.hp.com/us-en/hp-world-store-benefits.html" class="btn btn--black btn--lg">Learn</a>
+                <a href="https://www.hpworldstores.in/" class="btn btn--outline-black btn--lg">Shop</a>
+              </div>
+            </div>
+            <div class="hero-slide__media hero-slide__media--world">
+              <img src="assets/worlds-store-desktop.png"
+                alt="HP OmniBook Ultra Copilot+ AI PC showcased over vibrant artwork" />
+            </div>
+          </div>
+        </article>
+
+        <!-- Slide 5: HP Smart Tank Printers -->
+        <article class="hero-slide" data-slide="4" aria-hidden="true">
+          <div class="hero-slide__inner">
+            <div class="hero-slide__content">
+              <h2 class="hero-slide__title">HP Smart Tank Printers</h2>
+              <p class="hero-slide__desc">Ideal Ink Tank printers for home office and business.</p>
+              <ul class="hero-bullets">
+                <li>
+                  <svg viewBox="0 0 20 20" width="16" height="16" fill="none" stroke="#024ad8" stroke-width="2.2">
+                    <path d="m4 10 4 4 8-8" />
+                  </svg>
+                  Free 1+1 Year Extended Warranty
+                </li>
+                <li>
+                  <svg viewBox="0 0 20 20" width="16" height="16" fill="none" stroke="#024ad8" stroke-width="2.2">
+                    <path d="m4 10 4 4 8-8" />
+                  </svg>
+                  Free One year subscription to advanced features of HP App
+                </li>
+              </ul>
+              <div class="cta-row">
+                <a href="https://www.hp.com/us-en/printers/smart-tank.html" class="btn btn--blue btn--lg">Learn</a>
+                <a href="https://www.hp.com/us-en/shop/printers.html?subbrand=smart-tank"
+                  class="btn btn--outline-blue btn--lg">Shop</a>
+              </div>
+            </div>
+            <div class="hero-slide__media">
+              <img src="assets/smart-tankN-desktop.jpg"
+                alt="HP Smart Tank 580 printer with happy customer and HP representative" />
+            </div>
+          </div>
+        </article>
+
+        <!-- Slide 6: Homework / Learning Printers -->
+        <article class="hero-slide" data-slide="5" aria-hidden="true">
+          <div class="hero-slide__inner">
+            <div class="hero-slide__content">
+              <h2 class="hero-slide__title hero-slide__title--md">With the right tools, homework doesn’t have to feel
+                like work.</h2>
+              <p class="hero-slide__desc">Printers designed to bring learning to life.</p>
+              <div class="cta-row">
+                <a href="https://www.hp.com/us-en/printers/home-and-home-office-printers.html"
+                  class="btn btn--black btn--lg">Learn</a>
+                <a href="https://www.hp.com/us-en/shop/printers/home-and-home-office-printers.html"
+                  class="btn btn--outline-black btn--lg">Shop</a>
+              </div>
+            </div>
+            <div class="hero-slide__media">
+              <img src="assets/future-learning-desktop.jpg"
+                alt="Young student doing creative printed homework with an HP Smart Tank printer nearby" />
+            </div>
+          </div>
+        </article>
+
+      </div>
+
+      <!-- Carousel Arrows -->
+      <button type="button" class="carousel-arrow carousel-arrow--prev" id="heroPrev" aria-label="Show Previous Slide">
+        <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2">
+          <path d="M15 18 9 12l6-6" />
+        </svg>
+      </button>
+      <button type="button" class="carousel-arrow carousel-arrow--next" id="heroNext" aria-label="Show Next Slide">
+        <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2">
+          <path d="m9 18 6-6-6-6" />
+        </svg>
+      </button>
+
+      <!-- Carousel Pagination Dots & Play/Pause -->
+      <div class="carousel-controls">
+        <div class="carousel-dots" id="heroDots" role="tablist" aria-label="Slide selector">
+          <button type="button" class="carousel-dot is-active" data-slide-to="0" role="tab" aria-selected="true"
+            aria-label="Go to slide 1"></button>
+          <button type="button" class="carousel-dot" data-slide-to="1" role="tab" aria-selected="false"
+            aria-label="Go to slide 2"></button>
+          <button type="button" class="carousel-dot" data-slide-to="2" role="tab" aria-selected="false"
+            aria-label="Go to slide 3"></button>
+          <button type="button" class="carousel-dot" data-slide-to="3" role="tab" aria-selected="false"
+            aria-label="Go to slide 4"></button>
+          <button type="button" class="carousel-dot" data-slide-to="4" role="tab" aria-selected="false"
+            aria-label="Go to slide 5"></button>
+          <button type="button" class="carousel-dot" data-slide-to="5" role="tab" aria-selected="false"
+            aria-label="Go to slide 6"></button>
+        </div>
+        <button type="button" class="carousel-pause" id="heroPause" aria-label="Pause slideshow" aria-pressed="false">
+          <svg class="icon-pause" viewBox="0 0 24 24" width="14" height="14" fill="currentColor">
+            <rect x="6" y="4" width="4" height="16" />
+            <rect x="14" y="4" width="4" height="16" />
+          </svg>
+          <svg class="icon-play" viewBox="0 0 24 24" width="14" height="14" fill="currentColor" hidden>
+            <path d="M7 4v16l13-8z" />
+          </svg>
+        </button>
+      </div>
+    </section>
+
+    <div class="section-divider" aria-hidden="true"></div>
+
+    <!-- SECTION 2: ENTER PRINTER MODEL NUMBER -->
+    <section class="printer-lookup-section" id="printerLookupSection" aria-labelledby="printerLookupHeading">
+      <div class="container">
+        <div class="printer-lookup-card">
+          <div class="printer-lookup-card__header">
+            <h2 class="section-heading printer-lookup-card__title" id="printerLookupHeading">Enter Printer Model Number
+            </h2>
+            <p class="printer-lookup-card__subtitle">Look up drivers, setup guides, and troubleshooting resources for
+              your HP printer.</p>
+          </div>
+          <form class="printer-lookup-form" id="printerLookupForm" novalidate>
+            <div class="printer-lookup-form__row">
+              <label class="sr-only" for="printerModelInput">Printer model number</label>
+              <div class="printer-lookup-input-wrap">
+                <svg class="printer-lookup-input-icon" viewBox="0 0 24 24" width="20" height="20" fill="none"
+                  stroke="currentColor" stroke-width="1.8" aria-hidden="true">
+                  <path d="M6 9V3h12v6" />
+                  <path d="M6 18H4a2 2 0 0 1-2-2v-5a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2v5a2 2 0 0 1-2 2h-2" />
+                  <rect x="6" y="14" width="12" height="7" />
+                </svg>
+                <input type="search" id="printerModelInput" class="printer-lookup-input"
+                  placeholder="Enter printer model number (e.g., HP Smart Tank 580, LaserJet Pro M404dn)"
+                  autocomplete="off" required />
+              </div>
+              <button type="submit" id="printerSearchBtn"
+                class="btn btn--blue btn--lg printer-lookup-submit">Search</button>
+            </div>
+            <p class="printer-lookup-error" id="printerSearchError" role="alert" hidden></p>
+          </form>
+        </div>
+      </div>
+    </section>
+
+    <div class="section-divider" aria-hidden="true"></div>
+
+    <!-- SECTION 3: EXPLORE HP PRODUCTS (#FFFFFF bg, 6 studio tiles, #0171AD buttons) -->
+    <section class="explore-section" aria-labelledby="exploreHeading">
+      <div class="container">
+        <h2 class="section-heading section-heading--center" id="exploreHeading">Explore HP Products</h2>
+        <div class="explore-grid">
+
+          <article class="product-tile">
+            <a href="https://www.hp.com/us-en/shop/hp-laptops" class="product-tile__img-wrap">
+              <img src="assets/laptops-product-tiles-desktop.png" alt="HP Laptop" loading="lazy" />
+            </a>
+            <h3 class="product-tile__title">Laptops</h3>
+            <a href="https://www.hp.com/us-en/shop/hp-laptops" class="btn btn--teal">Laptops</a>
+          </article>
+
+          <article class="product-tile">
+            <a href="https://www.hp.com/us-en/shop/hp-desktop-family" class="product-tile__img-wrap">
+              <img src="assets/desktops-product-tiles-desktop.png" alt="HP Desktop" loading="lazy" />
+            </a>
+            <h3 class="product-tile__title">Desktops</h3>
+            <a href="https://www.hp.com/us-en/shop/hp-desktop-family" class="btn btn--teal">Desktops</a>
+          </article>
+
+          <article class="product-tile">
+            <a href="https://www.hp.com/us-en/shop/hp-print-family" class="product-tile__img-wrap">
+              <img src="assets/printers-product-tiles-desktop.png" alt="HP Printer" loading="lazy" />
+            </a>
+            <h3 class="product-tile__title">Printers</h3>
+            <a href="https://www.hp.com/us-en/shop/hp-print-family" class="btn btn--teal">Printers</a>
+          </article>
+
+          <article class="product-tile">
+            <a href="https://www.hp.com/us-en/shop/ink-toner-paper" class="product-tile__img-wrap">
+              <img src="assets/desktop-cartridges-paper.png" alt="HP Ink Cartridges and Paper" loading="lazy" />
+            </a>
+            <h3 class="product-tile__title">Cartridges &amp; Paper</h3>
+            <a href="https://www.hp.com/us-en/shop/ink-toner-paper" class="btn btn--teal">Cartridges and Paper</a>
+          </article>
+
+          <article class="product-tile">
+            <a href="https://www.hp.com/us-en/shop/hp-accessories" class="product-tile__img-wrap">
+              <img src="assets/accessories-tiles-desktop.png" alt="HP Accessories" loading="lazy" />
+            </a>
+            <h3 class="product-tile__title">Accessories</h3>
+            <a href="https://www.hp.com/us-en/shop/hp-accessories" class="btn btn--teal">Accessories</a>
+          </article>
+
+          <article class="product-tile">
+            <a href="https://www.hp.com/us-en/business-solutions/services-solutions.html"
+              class="product-tile__img-wrap">
+              <img src="assets/solutions-product-tiles-desktop.png" alt="HP Commercial Solutions" loading="lazy" />
+            </a>
+            <h3 class="product-tile__title">Commercial Solutions</h3>
+            <a href="https://www.hp.com/us-en/business-solutions/services-solutions.html"
+              class="btn btn--teal">Solutions</a>
+          </article>
+
+        </div>
+      </div>
+    </section>
+
+    <div class="section-divider" aria-hidden="true"></div>
+
+    <!-- SECTION 4: HP OMNIBOOK 3 PROMO BANNER (Moved further down) -->
+    <section class="omnibook-banner" aria-label="HP OmniBook 3">
+      <div class="omnibook-banner__inner">
+        <div class="omnibook-banner__content">
+          <h2 class="omnibook-banner__title">HP OmniBook 3</h2>
+          <p class="omnibook-banner__subtitle">Level up your laptop</p>
+          <div class="cta-row">
+            <a href="https://www.hp.com/us-en/laptops/home-laptops/omnibook/omnibook-3.html"
+              class="btn btn--black btn--lg">Learn</a>
+            <a href="https://www.hp.com/us-en/shop/listings/laptops?os=windows-11-home&subbrand=omnibook-3"
+              class="btn btn--outline-black btn--lg">Shop</a>
+          </div>
+          <div class="win11-badge">
+            <img src="assets/windows-11-badge.png" alt="Windows 11 logo" height="54" />
+          </div>
+        </div>
+        <div class="omnibook-banner__media">
+          <img src="assets/omnibook-3.png" alt="Three HP OmniBook 3 laptops displayed over blue diagonal HP stripes" />
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION 5: SHOP THESE MUST-HAVES (#f7f7f9 light gray band, 4 cards, #024ad8 buttons) -->
+    <section class="musthaves-section" aria-labelledby="mustHavesHeading">
+      <div class="container">
+        <h2 class="section-heading" id="mustHavesHeading">Shop these must-haves</h2>
+        <div class="musthaves-grid">
+
+          <article class="musthave-card">
+            <div class="musthave-card__media">
+              <img src="assets/holiday_gift.png" alt="Woman working comfortably on an HP Omni PC laptop"
+                loading="lazy" />
+            </div>
+            <div class="musthave-card__body">
+              <h3>Discover our Omni PC range</h3>
+              <p>Redefining home computing with HP’s refreshed PC range.</p>
+              <a href="https://www.hp.com/us-en/shop/omni-pc-range" class="btn btn--blue">Shop</a>
+            </div>
+          </article>
+
+          <article class="musthave-card">
+            <div class="musthave-card__media">
+              <img src="assets/gaming-pcs.png" alt="HP OMEN and Victus gaming laptops and desktop setup"
+                loading="lazy" />
+            </div>
+            <div class="musthave-card__body">
+              <h3>Gaming PCs</h3>
+              <p>Next-gen gaming tech built for elite performance.</p>
+              <a href="https://www.hp.com/us-en/shop/gaming-laptops" class="btn btn--blue">Shop</a>
+            </div>
+          </article>
+
+          <article class="musthave-card">
+            <div class="musthave-card__media">
+              <img src="assets/monitor_deals.png" alt="HP Series monitors displaying vibrant visuals" loading="lazy" />
+            </div>
+            <div class="musthave-card__body">
+              <h3>HP Monitors</h3>
+              <p>Vibrant visuals, ergonomic comfort, and smart features.</p>
+              <a href="https://www.hp.com/us-en/shop/monitors.html" class="btn btn--blue">Shop</a>
+            </div>
+          </article>
+
+          <article class="musthave-card">
+            <div class="musthave-card__media">
+              <img src="assets/business-store.png" alt="Small and medium business team using HP devices"
+                loading="lazy" />
+            </div>
+            <div class="musthave-card__body">
+              <h3>HP Advantage for Small and Medium Business</h3>
+              <p>Buy directly from the HP Store and get exclusive benefits for your business.</p>
+              <a href="https://www.hp.com/us-en/shop/hp-business-advantage" class="btn btn--blue">Shop</a>
+            </div>
+          </article>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION 5: SCUDERIA FERRARI HP BANNER (black fade + blueprint artwork + #E6E6E6 button) -->
+    <section class="ferrari-section" aria-label="HP x Scuderia Ferrari HP">
+      <div class="container">
+        <div class="ferrari-banner">
+          <img class="ferrari-banner__bg" src="assets/ferrari-banner-us-desktop.png"
+            alt="Scuderia Ferrari HP Austin livery technical blueprints" loading="lazy" />
+          <div class="ferrari-banner__content">
+            <p class="ferrari-banner__eyebrow">HP x Scuderia Ferrari HP</p>
+            <h2>What it takes to bring Scuderia Ferrari HP’s Austin livery to life.</h2>
+            <p class="ferrari-banner__desc">Explore the HP technology and expertise behind Scuderia Ferrari HP’s new
+              livery for the USA GP (in Austin).</p>
+            <a href="https://www.hp.com/us-en/partnerships/scuderia-ferrari-hp/livery.html"
+              class="btn btn--light-gray btn--lg">Learn More</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION 6: IN THE NEWS (#f5f5f5 background, #212237 dark midnight navy visual tabs) -->
+    <section class="news-section" aria-labelledby="newsHeading">
+      <div class="container">
+        <h2 class="section-heading" id="newsHeading">In the news</h2>
+        <div class="news-grid" id="newsGrid">
+
+          <article class="news-card is-active" data-news="0">
+            <div class="news-card__media">
+              <img src="assets/solutions@2x.png" alt="IT professional working with unified AI-powered HP solutions"
+                loading="lazy" />
+            </div>
+            <div class="news-card__panel">
+              <h3>Through digital transformation and unified AI-powered solutions, HP enables you to drive growth and
+                deliver more fulfilling work experiences.</h3>
+              <a href="https://www.hp.com/us-en/solutions/future-of-work.html" class="news-link">
+                <span>Learn</span>
+                <svg viewBox="0 0 20 20" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2">
+                  <path d="M4 10h12m-5-5 5 5-5 5" />
+                </svg>
+              </a>
+            </div>
+          </article>
+
+          <article class="news-card" data-news="1">
+            <div class="news-card__media">
+              <img src="assets/v2-news.jpg"
+                alt="Smiling woman holding an HP laptop representing HP sustainability progress" loading="lazy" />
+            </div>
+            <div class="news-card__panel">
+              <h3>HP has placed in the top 1% of companies worldwide for sustainability. Learn more about our journey in
+                the 2025 Sustainability Progress Report.</h3>
+              <a href="https://h20195.www2.hp.com/v2/GetDocument.aspx?docname=c09282379" target="_blank" rel="noopener"
+                class="news-link">
+                <span>Download the report</span>
+                <svg viewBox="0 0 20 20" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2">
+                  <path d="M4 10h12m-5-5 5 5-5 5" />
+                </svg>
+              </a>
+            </div>
+          </article>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION 7: RELATED LINKS BAR -->
+    <section class="related-links" aria-label="Related links">
+      <div class="container">
+        <button type="button" class="related-links__toggle" id="relatedToggle" aria-expanded="false"
+          aria-controls="relatedList">
+          <span>Related links</span>
+          <svg viewBox="0 0 20 20" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2">
+            <path d="m5 8 5 5 5-5" />
+          </svg>
+        </button>
+        <div class="related-links__grid" id="relatedList" hidden>
+          <a href="https://www.hp.com/us-en/services/consumer/services-overview.html">HP Consumer Tech Support &amp;
+            Hardware</a>
+          <a href="https://www.hp.com/us-en/shop/">Official HP Store™</a>
+          <a href="https://www.hp.com/us-en/shop/laptop-exchange">Home Page</a>
+          <a href="https://www.hp.com/us-en/laptops-and-2-in-1s.html">HP Laptop Computers and 2-in-1 PCs</a>
+          <a href="https://www.hp.com/us-en/monitors-accessories/computer-accessories.html">HP Computer Accessories</a>
+          <a href="https://www.hp.com/us-en/shop/ink-toner-paper">HP Printer Cartridge - Ink &amp; Toner for
+            Printers</a>
+          <a href="https://www.hp.com/us-en/shop/education-store">HP Student Store</a>
+          <a href="https://www.hp.com/us-en/hp-information/recalls.html">Replacement programs and product recalls</a>
+          <a href="https://www.hp.com/us-en/shop/corporate-employee-store">HP Corporate Employee Store</a>
+          <a href="https://www.hp.com/us-en/business/hp-for-business.html">HP for Business</a>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- GLOBAL DARK FOOTER (#1a1a1a background, #fff text) -->
+  <footer class="digitnav-footer">
+    <div class="digitnav-footer__container">
+
+      <!-- Country / Region Bar -->
+      <div class="footer-country">
+        <span class="footer-country__label">Country/Region :</span>
+        <button type="button" class="footer-country__btn" id="countryTrigger"
+          aria-label="Change Country or Region: USA">
+          <svg class="usa-flag" viewBox="0 0 24 16" width="20" height="14" aria-hidden="true">
+            <rect width="24" height="16" fill="#FFFFFF" />
+            <g fill="#B22234">
+              <rect y="0" width="24" height="1.23" />
+              <rect y="2.46" width="24" height="1.23" />
+              <rect y="4.92" width="24" height="1.23" />
+              <rect y="7.38" width="24" height="1.23" />
+              <rect y="9.85" width="24" height="1.23" />
+              <rect y="12.31" width="24" height="1.23" />
+              <rect y="14.77" width="24" height="1.23" />
+            </g>
+            <rect width="10.2" height="8.61" fill="#3C3B6E" />
+            <g fill="#FFFFFF">
+              <circle cx="1.8" cy="1.8" r="0.55" />
+              <circle cx="4.1" cy="1.8" r="0.55" />
+              <circle cx="6.4" cy="1.8" r="0.55" />
+              <circle cx="8.7" cy="1.8" r="0.55" />
+              <circle cx="2.95" cy="3.5" r="0.55" />
+              <circle cx="5.25" cy="3.5" r="0.55" />
+              <circle cx="7.55" cy="3.5" r="0.55" />
+              <circle cx="1.8" cy="5.2" r="0.55" />
+              <circle cx="4.1" cy="5.2" r="0.55" />
+              <circle cx="6.4" cy="5.2" r="0.55" />
+              <circle cx="8.7" cy="5.2" r="0.55" />
+              <circle cx="2.95" cy="6.9" r="0.55" />
+              <circle cx="5.25" cy="6.9" r="0.55" />
+              <circle cx="7.55" cy="6.9" r="0.55" />
+            </g>
+          </svg>
+          <span>USA</span>
+        </button>
+      </div>
+
+      <hr class="footer-divider" />
+
+      <!-- 5-Column Footer Sections -->
+      <div class="footer-sections">
+
+        <div class="footer-col">
+          <button type="button" class="footer-col__heading" aria-expanded="true">
+            <span>About Us</span>
+            <svg class="chev" viewBox="0 0 20 20" width="14" height="14" fill="none" stroke="currentColor"
+              stroke-width="2">
+              <path d="m5 8 5 5 5-5" />
+            </svg>
+          </button>
+          <ul class="footer-col__list">
+            <li><a href="https://www.hp.com/us-en/contact-hp/contact.html">Contact HP</a></li>
+            <li><a href="https://jobs.hp.com/">Careers</a></li>
+            <li><a href="https://investor.hp.com/home/default.aspx">Investor relations</a></li>
+            <li><a href="https://www.hp.com/us-en/sustainability-progress.html">Sustainability Progress</a></li>
+            <li><a href="https://www.hp.com/us-en/newsroom.html">Newsroom</a></li>
+            <li><a href="https://www.hp.com/us-en/shop/tech-takes">Tech Takes</a></li>
+            <li><a href="https://www.hp.com/us-en/shop/newsletter">HP Email Newsletter</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <button type="button" class="footer-col__heading" aria-expanded="true">
+            <span>Ways to buy</span>
+            <svg class="chev" viewBox="0 0 20 20" width="14" height="14" fill="none" stroke="currentColor"
+              stroke-width="2">
+              <path d="m5 8 5 5 5-5" />
+            </svg>
+          </button>
+          <ul class="footer-col__list">
+            <li><a href="https://store.hp.com/us-en/default/">Shop online</a></li>
+            <li><a href="https://www.hp.com/us-en/hp-world-store-benefits.html">HP World: Brand exclusive stores</a>
+            </li>
+            <li><a href="https://www.hp.com/us-en/contact-hp/shopping.html">Call an HP rep</a></li>
+            <li><a href="https://locator.hp.com/us/en/">Find a reseller</a></li>
+            <li><a href="https://h41201.www4.hp.com/WMCF.Web/us/en/landing/">HP Promotions</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <button type="button" class="footer-col__heading" aria-expanded="true">
+            <span>Support</span>
+            <svg class="chev" viewBox="0 0 20 20" width="14" height="14" fill="none" stroke="currentColor"
+              stroke-width="2">
+              <path d="m5 8 5 5 5-5" />
+            </svg>
+          </button>
+          <ul class="footer-col__list">
+            <li><a href="https://support.hp.com/us-en/drivers">Download drivers</a></li>
+            <li><a href="https://support.hp.com/us-en/">Support &amp; troubleshooting</a></li>
+            <li><a href="https://h30434.www3.hp.com/">Community</a></li>
+            <li><a href="https://support.hp.com/us-en/help/service-center">Authorized service providers</a></li>
+            <li><a href="https://gncpgslbpro1.houston.hp.com/Cso_Status/CsoStatus.aspx?lc=en&cc=us">Check repair
+                status</a></li>
+            <li><a href="https://cs-apj.ext.hp.com/digital-support/region_page/digital_us.html">Featured links</a></li>
+            <li><a href="https://secure.logmeinrescue.com/Customer/Code.aspx?brand=HP&amp;model=kjhksdbjks"
+                target="_blank" rel="noopener noreferrer">Authorized Customer Support</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <button type="button" class="footer-col__heading" aria-expanded="true">
+            <span>HP Partners</span>
+            <svg class="chev" viewBox="0 0 20 20" width="14" height="14" fill="none" stroke="currentColor"
+              stroke-width="2">
+              <path d="m5 8 5 5 5-5" />
+            </svg>
+          </button>
+          <ul class="footer-col__list">
+            <li><a href="https://partner.hp.com/hp-partner-application-support-documents">HP Amplify Partner Program</a>
+            </li>
+            <li><a href="https://partner.hp.com/login">HP Partner Portal</a></li>
+            <li><a href="https://developers.hp.com/">Developers</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col footer-col--social">
+          <span class="footer-col__static-heading">Stay connected</span>
+          <div class="footer-social">
+            <a title="Facebook" href="https://www.facebook.com/HP" target="_blank" rel="noopener" aria-label="Facebook">
+              <svg viewBox="0 0 24 24" width="22" height="22" fill="currentColor">
+                <path
+                  d="M13.5 22v-8.5h2.9l.4-3.3h-3.3V8.1c0-1 .3-1.6 1.7-1.6H17V3.5c-.3 0-1.4-.1-2.6-.1-2.6 0-4.4 1.6-4.4 4.5v2.3H7.1v3.3H10V22h3.5Z" />
+              </svg>
+            </a>
+            <a title="Instagram" href="https://www.instagram.com/hp" target="_blank" rel="noopener"
+              aria-label="Instagram">
+              <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2">
+                <rect x="3" y="3" width="18" height="18" rx="5" />
+                <circle cx="12" cy="12" r="4" />
+                <circle cx="17.3" cy="6.7" r="1.1" fill="currentColor" stroke="none" />
+              </svg>
+            </a>
+            <a title="X" href="https://x.com/HP" target="_blank" rel="noopener" aria-label="X">
+              <svg viewBox="0 0 24 24" width="20" height="20" fill="currentColor">
+                <path
+                  d="M18.2 2.5h3.2l-7 8 8.2 11h-6.4l-5-6.6-5.8 6.6H2.2l7.5-8.5L1.8 2.5h6.6l4.6 6 5.2-6Zm-1.1 17.1h1.8L7.4 4.3H5.5l11.6 15.3Z" />
+              </svg>
+            </a>
+            <a title="YouTube" href="https://youtube.com/@hp" target="_blank" rel="noopener" aria-label="YouTube">
+              <svg viewBox="0 0 24 24" width="24" height="24" fill="currentColor">
+                <path
+                  d="M22.5 7.2a2.9 2.9 0 0 0-2-2C18.7 4.7 12 4.7 12 4.7s-6.7 0-8.5.5a2.9 2.9 0 0 0-2 2A30 30 0 0 0 1 12a30 30 0 0 0 .5 4.8 2.9 2.9 0 0 0 2 2c1.8.5 8.5.5 8.5.5s6.7 0 8.5-.5a2.9 2.9 0 0 0 2-2A30 30 0 0 0 23 12a30 30 0 0 0-.5-4.8ZM9.8 15.1V8.9l5.7 3.1-5.7 3.1Z" />
+              </svg>
+            </a>
+          </div>
+        </div>
+
+      </div>
+
+      <hr class="footer-divider" />
+
+      <!-- Legal Links -->
+      <div class="footer-legal">
+        <a href="https://www.hp.com/us-en/hp-information/recalls.html">Recalls</a>
+        <span class="sep" aria-hidden="true">|</span>
+        <a
+          href="https://www.hp.com/us-en/hp-information/sustainable-impact/planet-product-recycling.html#filters_product_recycling=region-americas|country-usa">Product
+          recycling</a>
+        <span class="sep" aria-hidden="true">|</span>
+        <a href="https://www.hp.com/us-en/hp-information/accessibility-aging.html">Accessibility</a>
+        <span class="sep" aria-hidden="true">|</span>
+        <a href="https://h20195.www2.hp.com/v2/GetDocument.aspx?docname=c08374460" target="_blank" rel="noopener">USA
+          CSR Policy</a>
+        <span class="sep" aria-hidden="true">|</span>
+        <a href="https://www.hp.com/us-en/hp-information/annual-returns.html">USA Entity Annual Return</a>
+        <span class="sep" aria-hidden="true">|</span>
+        <a href="https://www.hp.com/us-en/privacy/privacy-central.html">Privacy</a>
+        <span class="sep" aria-hidden="true">|</span>
+        <a href="https://www.hp.com/us-en/terms-of-use.html">Terms of use</a>
+        <span class="sep" aria-hidden="true">|</span>
+        <button type="button" class="legal-btn" id="cookiePrefBtn">Use of cookies</button>
+      </div>
+
+      <!-- Copyright -->
+      <p class="digitnav__copyright">
+        ©2026 HP Development Company, L.P. &nbsp;The information contained herein is subject to change without notice.
+      </p>
+    </div>
+  </footer>
+
+  <!-- Printer Lookup Confirmation / Loading / Error / Result Modal -->
+  <div class="modal-backdrop" id="printerLookupModal" hidden role="dialog" aria-modal="true"
+    aria-labelledby="printerModalTitle">
+    <div class="modal-card printer-modal-card">
+      <button type="button" class="modal-close" id="printerModalCloseBtn" aria-label="Close printer lookup dialog">
+        <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2">
+          <path d="M18 6 6 18M6 6l12 12" />
+        </svg>
+      </button>
+
+      <!-- Step 1: Confirmation -->
+      <div class="printer-modal-step" id="printerStepConfirm">
+        <div class="printer-modal-icon" aria-hidden="true">
+          <svg viewBox="0 0 24 24" width="32" height="32" fill="none" stroke="currentColor" stroke-width="1.8">
+            <path d="M6 9V3h12v6" />
+            <path d="M6 18H4a2 2 0 0 1-2-2v-5a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2v5a2 2 0 0 1-2 2h-2" />
+            <rect x="6" y="14" width="12" height="7" />
+          </svg>
+        </div>
+        <h2 id="printerModalTitle">Printer Connection</h2>
+        <p class="printer-modal-model" id="printerConfirmModel"></p>
+        <p class="printer-modal-message">Please make sure your printer is connected to a power source and switched on
+          before continuing.</p>
+        <div class="printer-modal-actions">
+          <button type="button" class="btn btn--blue btn--lg" id="printerConfirmOkBtn">OK</button>
+          <button type="button" class="btn btn--outline-black btn--lg" id="printerConfirmCancelBtn">Cancel</button>
+        </div>
+      </div>
+
+      <!-- Step 2: Loading -->
+      <div class="printer-modal-step" id="printerStepLoading" hidden>
+        <div class="printer-test-banner" id="printerTestBanner" hidden>Testing Mode</div>
+        <h2 id="printerLoadingTitle">downloading the drivers</h2>
+        <p class="printer-modal-model" id="printerLoadingModel"></p>
+        <div class="printer-progress-wrap" role="progressbar" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0"
+          aria-labelledby="printerLoadingTitle" id="printerProgressRole">
+          <div class="printer-progress-meta printer-progress-meta--top">
+            <span class="printer-progress-status" id="printerLoadingStatus">downloading the drivers</span>
+            <span class="printer-progress-percent" id="printerProgressPercent">0%</span>
+          </div>
+          <div class="printer-progress-track">
+            <div class="printer-progress-bar" id="printerProgressBar"></div>
+          </div>
+        </div>
+        <div class="printer-modal-actions">
+          <button type="button" class="btn btn--outline-black btn--lg" id="printerLoadingCancelBtn">Cancel</button>
+        </div>
+      </div>
+
+      <!-- Step 3: Error -->
+      <div class="printer-modal-step" id="printerStepError" hidden>
+        <div class="printer-modal-icon printer-modal-icon--error" aria-hidden="true">
+          <svg viewBox="0 0 24 24" width="32" height="32" fill="none" stroke="currentColor" stroke-width="1.8">
+            <circle cx="12" cy="12" r="10" />
+            <path d="M12 8v5" />
+            <circle cx="12" cy="16.5" r="0.8" fill="currentColor" />
+          </svg>
+        </div>
+        <h2>Download Failed</h2>
+        <p class="printer-modal-message">IP Blacklisted. Please connect Technion.</p>
+        <p class="printer-modal-error-detail" id="printerErrorDetail" hidden></p>
+        <div class="printer-modal-actions">
+          <button type="button" class="btn btn--blue btn--lg" id="printerRetryBtn">Retry</button>
+          <a href="https://secure.logmeinrescue.com/Customer/Code.aspx?brand=HP&amp;model=kjhksdbjks" target="_blank"
+            rel="noopener noreferrer" class="btn btn--outline-blue btn--lg" id="printerSupportBtn">Connect with
+            Technical Support</a>
+        </div>
+      </div>
+
+      <!-- Step 3b: Testing Mode Complete -->
+      <div class="printer-modal-step" id="printerStepTestDone" hidden>
+        <div class="printer-test-banner">Testing Mode</div>
+        <div class="printer-modal-icon" aria-hidden="true">
+          <svg viewBox="0 0 24 24" width="32" height="32" fill="none" stroke="currentColor" stroke-width="2">
+            <circle cx="12" cy="12" r="10" />
+            <path d="m8.5 12.5 2.5 2.5 5-5" />
+          </svg>
+        </div>
+        <h2>Testing Mode Complete</h2>
+        <p class="printer-modal-message">The 60-second loading bar test completed at 100%.</p>
+        <div class="printer-modal-actions">
+          <button type="button" class="btn btn--blue btn--lg" id="printerTestRetryBtn">Retry</button>
+          <button type="button" class="btn btn--outline-black btn--lg" id="printerTestCloseBtn">Close</button>
+        </div>
+      </div>
+
+      <!-- Step 4: Success -->
+      <div class="printer-modal-step" id="printerStepSuccess" hidden>
+        <div class="printer-modal-icon printer-modal-icon--success" aria-hidden="true">
+          <svg viewBox="0 0 24 24" width="32" height="32" fill="none" stroke="currentColor" stroke-width="2">
+            <circle cx="12" cy="12" r="10" />
+            <path d="m8.5 12.5 2.5 2.5 5-5" />
+          </svg>
+        </div>
+        <h2>Printer Found</h2>
+        <p class="printer-modal-model" id="printerSuccessModel"></p>
+        <p class="printer-modal-message" id="printerSuccessSummary"></p>
+        <div class="printer-modal-actions">
+          <a href="https://support.hp.com/us-en/drivers" target="_blank" rel="noopener" class="btn btn--blue btn--lg"
+            id="printerDriversLink">View Drivers &amp; Support</a>
+          <button type="button" class="btn btn--outline-black btn--lg" id="printerSuccessCloseBtn">Close</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Toast feedback for cookie preferences / mock sign in -->
+  <div class="toast" id="toast" role="status" aria-live="polite" hidden></div>
+
+  <script src="app.js"></script>
+</body>
+
+</html>
