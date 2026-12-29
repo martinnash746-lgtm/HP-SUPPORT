@@ -678,7 +678,7 @@
 
       printerLoadingModel.textContent = `Model: ${currentModel}`;
       showModalStep('loading');
-      updateProgress(0, 'downloading the drivers');
+      updateProgress(0, 'Downloading The Drivers');
 
       function tick() {
         if (isCancelled) return;
@@ -686,10 +686,10 @@
 
         if (elapsed < RAMP_DURATION_MS) {
           const currentPercent = (elapsed / RAMP_DURATION_MS) * targetPercent;
-          updateProgress(currentPercent, 'downloading the drivers');
+          updateProgress(currentPercent, 'Downloading The Drivers');
           progressTimerId = setTimeout(tick, 250);
         } else if (elapsed < TOTAL_DURATION_MS) {
-          updateProgress(targetPercent, 'downloading the drivers');
+          updateProgress(targetPercent, 'Downloading The Drivers');
           progressTimerId = setTimeout(tick, TOTAL_DURATION_MS - elapsed);
         } else {
           progressTimerId = null;
